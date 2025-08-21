@@ -1,0 +1,9 @@
+{
+    "cooldown": 180,
+    "log_level": "INFO",
+    "log_file": "defense_detection.log",
+    "default_channel": 6,
+    "max_retries": 3,
+    "check_privileges": true,
+    "backup_original_settings": true
+}
