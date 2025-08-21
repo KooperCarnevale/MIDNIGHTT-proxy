@@ -1,0 +1,45 @@
+# Defense Detection System Requirements
+# 
+# System packages required (install with apt/yum/dnf):
+# - aircrack-ng (provides airmon-ng for monitor mode)
+# - macchanger (for MAC address randomization)
+# - rfkill (for radio frequency management)
+# - iw (modern wireless configuration tool)
+# - wireless-tools (legacy wireless tools like iwconfig)
+# - net-tools (for ifconfig, deprecated but still used)
+# - iproute2 (for ip command, modern networking tool)
+#
+# Installation commands:
+# Ubuntu/Debian: sudo apt install aircrack-ng macchanger rfkill iw wireless-tools net-tools
+# RHEL/CentOS:   sudo yum install aircrack-ng macchanger rfkill iw wireless-tools net-tools
+# Arch Linux:    sudo pacman -S aircrack-ng macchanger rfkill iw wireless_tools net-tools
+#
+# Python Dependencies:
+# All required Python modules are part of the standard library:
+# - subprocess (system command execution)
+# - time (timing and delays)
+# - datetime (timestamp management)
+# - logging (comprehensive logging system)
+# - curses (terminal UI interface)
+# - sys (system-specific parameters)
+# - os (operating system interface)
+# - json (configuration file parsing)
+# - argparse (command-line argument parsing)
+# - signal (signal handling for graceful shutdown)
+# - collections (defaultdict for cooldown tracking)
+# - pathlib (modern path handling)
+# - typing (type hints for better code documentation)
+#
+# No additional Python packages need to be installed via pip.
+#
+# Runtime Requirements:
+# - Linux operating system (tested on Ubuntu 18.04+, Debian 10+, Kali Linux)
+# - Python 3.6 or higher
+# - Root/sudo privileges (required for network interface manipulation)
+# - Wireless network interface that supports monitor mode
+# - Terminal that supports curses (most modern terminals)
+#
+# Optional but Recommended:
+# - systemd (for NetworkManager service management)
+# - NetworkManager (for automatic network restoration)
+# - Modern wireless drivers (for better monitor mode support)
